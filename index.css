@@ -1,0 +1,161 @@
+/* Page background */
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background:#E2E8F0; /* darker soft background */
+}
+
+/* Overlay */
+.overlay{
+    background:#E2E8F0;
+    min-height:100vh;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 40px;
+    background:#3A506B;
+    color:white;
+}
+
+.navbar h2{
+    margin:0;
+}
+
+/* Menu buttons */
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:16px;
+}
+
+.navbar a:hover{
+    text-decoration:underline;
+}
+
+/* Main content */
+.container{
+    text-align:center;
+    padding-top:100px;
+}
+
+/* Title */
+.container h1{
+    color:#2C3E50;
+    font-size:40px;
+}
+
+/* Cards section */
+.cards{
+    margin-top:40px;
+}
+
+/* Cards */
+.card{
+    display:inline-block;
+    width:200px;
+    padding:30px;
+    margin:20px;
+
+    background:#FFFFFF; /* bright white so it pops */
+    border-radius:12px;
+
+    border:1px solid #d1d9e0;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+
+    transition:0.3s;
+}
+
+/* Card hover effect */
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.18);
+}
+
+/* Card text */
+.card h3{
+    margin:10px 0;
+    color:#3A506B;
+}
+
+/* Form container */
+.form-box{
+    width:350px;
+    margin:auto;
+
+    background:white;
+    padding:30px;
+
+    border-radius:12px;
+    border:1px solid #d1d9e0;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Inputs */
+input, select{
+    width:90%;
+    padding:10px;
+    margin:10px 0;
+
+    border:1px solid #cfd6de;
+    border-radius:6px;
+
+    font-size:15px;
+}
+
+/* Focus effect */
+input:focus, select:focus{
+    outline:none;
+    border-color:#3A506B;
+    box-shadow:0 0 5px rgba(58,80,107,0.4);
+}
+
+/* Buttons */
+button{
+    padding:10px 20px;
+    background:#3A506B;
+    border:none;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+/* Button hover */
+button:hover{
+    background:#2C3E50;
+}
+
+/* Table styling */
+table{
+    border-collapse:collapse;
+    width:60%;
+    margin:50px auto;
+    background:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+th, td{
+    padding:12px;
+    text-align:center;
+    border:1px solid #e2e6ea;
+}
+
+th{
+    background:#3A506B;
+    color:white;
+}
+
+tr:nth-child(even){
+    background:#f4f6f9;
+}
+p{
+    color: rgba(58, 56, 56, 0.842);
+}

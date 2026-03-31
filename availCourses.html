@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses</title>
+
+<style>
+
+/* Remove top margin */
+body{
+    margin:0;
+    background:#E2E8F0;
+    font-family:Segoe UI, sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 40px;
+    background:#3A506B;
+    color:white;
+}
+
+.navbar h2{
+    margin:0;
+}
+
+/* Navbar link */
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+}
+
+/* Table */
+table{
+    border-collapse: collapse;
+    width:60%;
+    margin:50px auto; /* space between navbar and table */
+    background:white;
+}
+
+th, td{
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#3A506B;
+    color:white;
+}
+
+td{
+    background:#f4f6f9;
+}
+
+</style>
+
+<script src="index.js"></script>
+
+</head>
+
+<body>
+
+<div class="navbar">
+<h2>Course Portal</h2>
+
+<!-- <div>
+<a href="availCourses.html">Courses</a>
+</div> -->
+
+</div>
+
+<table border="1">
+<tr>
+<th>Course Id</th>
+<th>Course Name</th>
+<th>Course Trainer</th>
+<th>Duration in weeks</th>
+</tr>
+
+<tbody id="coursetable"></tbody>
+</table>
+
+<script>
+window.onload=function(){
+showCourses();
+}
+</script>
+
+</body>
+</html>

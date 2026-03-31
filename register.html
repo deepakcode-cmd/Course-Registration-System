@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Register Course</title>
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="navbar">
+<h2>Course Portal</h2>
+</div>
+
+<br><br>
+
+<div class="form-box">
+
+<h2>Register Course</h2>
+
+<form action="http://localhost:8080/courses/register" method="post">
+
+<input type="text" name="name" id="name" placeholder="Full Name" required>
+
+<input type="email" name="emailId" id="emailId" placeholder="Email Address" required>
+
+<select id="course" name="courseName" required>
+<option value="" disabled selected>Select a Course</option>
+<option value="Java Essentials">Java Essentials</option>
+<option value="Python for ML">Python for ML</option>
+<option value="Spring Boot">Spring Boot Development</option>
+<option value="Web Development">Full Stack Web Development</option>
+</select>
+
+<br><br>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
